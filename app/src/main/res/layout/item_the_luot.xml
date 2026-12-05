@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="#F5F7FA"
+    android:orientation="vertical"
+    android:padding="12dp">
+    <TextView
+        android:id="@+id/txtThongTinChinh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="T1 · Lan · 4 lượt"
+        android:textColor="#1E293B"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/txtThongTinPhu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Viết tắt: L  |  Nhóm: Vừa lượt"
+        android:textColor="#475569"
+        android:textSize="13sp" />
